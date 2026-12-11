@@ -14,9 +14,13 @@
 唯一一條規則：會花錢、不能反悔的事（付款、刪資料、對外發信或發文），一定先停下來問我；其他的你們自己決定。
 ```
 
-## 想讓它真的自動跑
-這張表搭配的「手機一句話 → 電腦上的 Claude 在背景做完」串接方式，放在另一個專案：
-[ai-team-kit](https://github.com/Roylin-ai/ai-team-kit)
+## 三個庫的關係
+
+| 庫 | 是什麼 | 有沒有程式 |
+|---|---|---|
+| [ai-team-kit](https://github.com/Roylin-ai/ai-team-kit) | AI 團隊串接包：手機一句話派工給電腦上的 Claude，Codex 審查，會花錢的事等你確認 | 有（想真的自動跑，用這個） |
+| [mira-ai-team](https://github.com/Roylin-ai/mira-ai-team) | Mira 分工表：一個老闆＋七個職位，提示詞可以貼進任何 AI 的自訂指示 | 沒有，只有圖和說明 |
+| [ai-team](https://github.com/Roylin-ai/ai-team) | 2026 年 11 月的舊版分工說明網站（文字／漫畫／3D），已封存、不再更新 | 沒有 |
 
 ---
 10X｜一人公司的 AI 工作法
